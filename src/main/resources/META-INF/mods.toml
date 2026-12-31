@@ -8,8 +8,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 displayURL="${mod_homepage}"
 issueTrackerURL="${mod_issues}"
-logoFile="icon.png"
-bannerFile="banner.png"
+logoFile="banner.png"
 authors="${mod_authors}"
 description='''${mod_description}'''
 
